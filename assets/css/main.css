@@ -3177,3 +3177,39 @@ input, select, textarea {
         justify-content: center;
     }
 }
+/* Blog series headings (2026-12) */
+.blog-list .blog-series {
+    margin: 1.4em 0 0.2em 0;
+    font-size: 1.1em;
+}
+.blog-list .blog-series:first-child {
+    margin-top: 0;
+}
+.blog-list .blog-series span {
+    color: #888;
+    font-weight: normal;
+    font-size: 0.8em;
+}
+.blog-list .blog-series-intro {
+    color: #666;
+    font-size: 0.85em;
+    margin-bottom: 0.7em;
+}
+
+/* Earlier data work, under the project slideshow (2026-12) */
+.earlier-work {
+    text-align: left;
+    margin-top: 2em;
+}
+.earlier-work h3 {
+    font-size: 1em;
+    margin-bottom: 0.4em;
+}
+.earlier-work ul {
+    margin: 0;
+    padding-left: 1.2em;
+    font-size: 0.85em;
+}
+.earlier-work li {
+    margin-bottom: 0.2em;
+}
